@@ -3,22 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aamod — Research</title>
+<title>Aamod Varma — Projects</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Aamod</h1>
+<h1>Aamod Varma</h1>
 
 <nav>
   <a href="index.html">about</a> ·
   <a href="research.html">research</a> ·
   <a href="projects.html">projects</a> ·
   <a href="contact.html">contact</a> ·
-  <a href="misc.html">misc</a>
+  <a href="misc.html">misc</a> ·
+  <a href="AamodVarma_CV.pdf">cv</a>
 </nav>
 
 <h2>Projects</h2>
+
+<div class="entry">
+  <p><strong>Spectral training dynamics in diffusion models.</strong>
+  Exposition of Bonnaire, Urfin, Biroli, and Mézard (NeurIPS 2025) on why
+  diffusion models generalize before they memorize: deriving the empirical score
+  target and the closed-form gradient-flow solution, interpreting its training
+  timescales, and checking it numerically against gradient descent.</p>
+  <p class="meta">Advanced Statistical Theory for ML course project, Fall 2026 · in progress</p>
+</div>
+
+<div class="entry">
+  <p><strong>Structured-mask diffusion for image restoration.</strong>
+  Mask-conditioned DDPMs for inpainting on FFHQ. Compared edge and semantic
+  conditioning, weighted losses, and adaptive noise schedules; edge conditioning
+  cut FID from 48.0 to 20.3, and the adaptive-noise regressions traced back to a
+  mismatch with the Gaussian forward process.</p>
+  <p class="meta">Deep Learning course project, 2025 · PyTorch, U-Net</p>
+</div>
+
+<div class="entry">
+  <p><strong>Table extraction for contract documents.</strong>
+  Owned the table-extraction service at PRGX: fine-tuned Qwen-VL and integrated
+  PaddleOCR, cutting runtime by 90% and improving TEDS from 0.50 to 0.80. Also
+  fine-tuned BERT and Mistral for contract named entity recognition.</p>
+  <p class="meta">PRGX, 2025</p>
+</div>
+
+<div class="entry">
+  <p><strong>Course content pipeline.</strong>
+  Python pipeline that generates and formats multivariable calculus problems
+  for WeBWorK, Canvas, and question banks, used in courses with 380+ students.</p>
+  <p class="meta">School of Mathematics, Georgia Tech, 2024</p>
+</div>
+
+<div class="entry">
+  <p><strong>TraverGo.</strong>
+  Hotel search combining semantic search over Qdrant, sentiment analysis of
+  reviews, and a chatbot backed by hotel data and real-time information.
+  First place in the Traversaal AI track.</p>
+  <p class="meta">Hacklytics 2024 · <a href="https://devfolio.co/projects/travergo-88bb">devfolio</a></p>
+</div>
 
 </body>
 </html>

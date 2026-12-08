@@ -108,3 +108,8 @@ footer {
   color: var(--muted);
   font-size: 0.85rem;
 }
+
+.meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
